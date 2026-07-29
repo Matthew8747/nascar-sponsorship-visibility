@@ -1,0 +1,23 @@
+{
+  "collection_date": "2026-07-21T22:35:10.127687",
+  "rebuild_note": "date-filtered + widened sponsor tagging; see header cell",
+  "videos_searched": 354,
+  "videos_kept_in_race_window": 176,
+  "videos_dropped_off_window": 178,
+  "publication_window_days": [
+    -1,
+    30
+  ],
+  "total_views_kept": 18055482,
+  "total_views_before_filter": 90068892,
+  "races_covered": 36,
+  "sponsors_tracked": [
+    "FedEx",
+    "NAPA",
+    "McDonald's",
+    "Ally",
+    "Busch Light"
+  ],
+  "tagging_signals": "brand name OR driver name OR car number, over title + description",
+  "limitation": "metadata-based proxy for on-screen exposure; no computer vision applied"
+}

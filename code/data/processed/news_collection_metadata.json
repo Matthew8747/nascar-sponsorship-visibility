@@ -1,0 +1,40 @@
+{
+  "collection_date": "2026-07-21T22:45:19.183959",
+  "method": "Google News RSS, scripted execution of the brief's manual search protocol",
+  "deviation_note": "the brief specified manual incognito searching; automated for reproducibility and consistency - protocol (query template, race-week+7d window, first-10-results, tier table) unchanged",
+  "query_template": [
+    "\"[Sponsor]\" NASCAR \"[Race Name]\" after:<race-1d> before:<race+7d>",
+    "\"[Driver]\" NASCAR \"[Race Name]\" after:<race-1d> before:<race+7d>"
+  ],
+  "queries_per_sponsor_race": 2,
+  "results_per_query": 10,
+  "classification_rule": {
+    "Primary": "sponsor brand in headline",
+    "Secondary": "sponsor's driver in headline, brand not in headline",
+    "Passing": "neither in headline - logged raw, excluded from summary"
+  },
+  "brand_collisions_scrubbed": [
+    "'Ally 400' - Nashville race title sponsorship, not #48 car exposure",
+    "'Busch Light Pole (Award)' - series-wide qualifying award, not #1 car exposure"
+  ],
+  "limitation": "headline-level classification only; article body text was not retrieved, so Secondary is an inference rather than a verified body mention. Applied identically to all sponsors.",
+  "sponsors_tracked": [
+    "FedEx",
+    "NAPA",
+    "McDonald's",
+    "Ally",
+    "Busch Light"
+  ],
+  "total_articles_logged": 1794,
+  "counted_primary_secondary": 213,
+  "mention_types_counted": [
+    "Primary",
+    "Secondary"
+  ],
+  "tier_weights": {
+    "Tier 1": 1.0,
+    "Tier 2": 0.8,
+    "Tier 3": 0.6,
+    "Tier 4": 0.4
+  }
+}

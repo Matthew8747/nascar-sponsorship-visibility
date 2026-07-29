@@ -1,0 +1,22 @@
+{
+  "standardization_date": "2026-07-22T15:42:55.362598",
+  "date_format": "%Y-%m-%d",
+  "race_name_source": "youtube_engagement_2024.csv (canonical 36-race list)",
+  "race_name_join_key": "race_number",
+  "race_name_join_verified_by": "race_date equality across sources (0 mismatches)",
+  "race_name_mapping_count": 127,
+  "canonical_race_count": 36,
+  "sponsor_name_mapping_count": 20,
+  "sponsor_key_column": "Primary_Sponsor (season-long), not Sponsor (per-race car livery)",
+  "target_sponsors": [
+    "FedEx",
+    "NAPA",
+    "McDonald's",
+    "Ally",
+    "Busch Light"
+  ],
+  "merge_key_components": [
+    "race_number",
+    "sponsor"
+  ]
+}

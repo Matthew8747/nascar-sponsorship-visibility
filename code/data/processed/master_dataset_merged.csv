@@ -1,0 +1,181 @@
+race_number,race_name,race_date,sponsor,driver,team,finish_position,laps_led,merge_key,reddit_mentions,reddit_total_score,reddit_avg_score,reddit_total_comments,reddit_engagement_per_mention,youtube_total_views,youtube_sponsor_videos,youtube_sponsor_views,youtube_sponsor_likes,youtube_view_share,news_total_mentions,news_primary_mentions,news_weighted_mentions
+1,Daytona 500,2024-02-19,Ally,Alex Bowman,Hendrick Motorsports,2,0,1_Ally,0.0,0.0,0.0,0.0,0.0,2455777,0,0,0,0.0,6.0,0.0,4.0
+1,Daytona 500,2024-02-19,Busch Light,Ross Chastain,Trackhouse Racing,21,14,1_Busch Light,1.0,1.0,1.0,0.0,1.0,2455777,0,0,0,0.0,9.0,1.0,6.6
+1,Daytona 500,2024-02-19,FedEx,Denny Hamlin,Joe Gibbs Racing,19,10,1_FedEx,0.0,0.0,0.0,0.0,0.0,2455777,0,0,0,0.0,6.0,1.0,4.0
+1,Daytona 500,2024-02-19,McDonald's,Bubba Wallace,23XI Racing,5,3,1_McDonald's,0.0,0.0,0.0,0.0,0.0,2455777,0,0,0,0.0,3.0,0.0,2.6
+1,Daytona 500,2024-02-19,NAPA,Chase Elliott,Hendrick Motorsports,14,13,1_NAPA,0.0,0.0,0.0,0.0,0.0,2455777,0,0,0,0.0,6.0,1.0,3.6
+2,Ambetter Health 400,2024-02-25,Ally,Alex Bowman,Hendrick Motorsports,27,0,2_Ally,0.0,0.0,0.0,0.0,0.0,708790,0,0,0,0.0,0.0,0.0,0.0
+2,Ambetter Health 400,2024-02-25,Busch Light,Ross Chastain,Trackhouse Racing,7,0,2_Busch Light,0.0,0.0,0.0,0.0,0.0,708790,0,0,0,0.0,1.0,0.0,0.4
+2,Ambetter Health 400,2024-02-25,FedEx,Denny Hamlin,Joe Gibbs Racing,23,15,2_FedEx,2.0,2.0,1.0,0.0,1.0,708790,1,266758,3960,37.6357,3.0,0.0,1.7999999999999998
+2,Ambetter Health 400,2024-02-25,McDonald's,Bubba Wallace,23XI Racing,5,3,2_McDonald's,1.0,1.0,1.0,0.0,1.0,708790,0,0,0,0.0,1.0,0.0,0.6
+2,Ambetter Health 400,2024-02-25,NAPA,Chase Elliott,Hendrick Motorsports,15,0,2_NAPA,1.0,1.0,1.0,0.0,1.0,708790,1,266758,3960,37.6357,2.0,0.0,1.2
+3,Pennzoil 400 presented by Jiffy Lube,2024-03-03,Ally,Alex Bowman,Hendrick Motorsports,18,3,3_Ally,1.0,1.0,1.0,0.0,1.0,290565,0,0,0,0.0,0.0,0.0,0.0
+3,Pennzoil 400 presented by Jiffy Lube,2024-03-03,Busch Light,Ross Chastain,Trackhouse Racing,4,2,3_Busch Light,0.0,0.0,0.0,0.0,0.0,290565,0,0,0,0.0,1.0,0.0,1.0
+3,Pennzoil 400 presented by Jiffy Lube,2024-03-03,FedEx,Denny Hamlin,Joe Gibbs Racing,8,16,3_FedEx,0.0,0.0,0.0,0.0,0.0,290565,1,111,2,0.0382,0.0,0.0,0.0
+3,Pennzoil 400 presented by Jiffy Lube,2024-03-03,McDonald's,Bubba Wallace,23XI Racing,35,0,3_McDonald's,0.0,0.0,0.0,0.0,0.0,290565,0,0,0,0.0,0.0,0.0,0.0
+3,Pennzoil 400 presented by Jiffy Lube,2024-03-03,NAPA,Chase Elliott,Hendrick Motorsports,12,0,3_NAPA,0.0,0.0,0.0,0.0,0.0,290565,0,0,0,0.0,0.0,0.0,0.0
+4,Shriners Childrens 500,2024-03-10,Ally,Alex Bowman,Hendrick Motorsports,20,0,4_Ally,0.0,0.0,0.0,0.0,0.0,237786,0,0,0,0.0,0.0,0.0,0.0
+4,Shriners Childrens 500,2024-03-10,Busch Light,Ross Chastain,Trackhouse Racing,6,0,4_Busch Light,1.0,1.0,1.0,0.0,1.0,237786,0,0,0,0.0,0.0,0.0,0.0
+4,Shriners Childrens 500,2024-03-10,FedEx,Denny Hamlin,Joe Gibbs Racing,11,68,4_FedEx,0.0,0.0,0.0,0.0,0.0,237786,0,0,0,0.0,1.0,0.0,0.6
+4,Shriners Childrens 500,2024-03-10,McDonald's,Bubba Wallace,23XI Racing,16,0,4_McDonald's,0.0,0.0,0.0,0.0,0.0,237786,0,0,0,0.0,0.0,0.0,0.0
+4,Shriners Childrens 500,2024-03-10,NAPA,Chase Elliott,Hendrick Motorsports,19,0,4_NAPA,0.0,0.0,0.0,0.0,0.0,237786,0,0,0,0.0,0.0,0.0,0.0
+5,Food City 500,2024-03-17,Ally,Alex Bowman,Hendrick Motorsports,4,3,5_Ally,0.0,0.0,0.0,0.0,0.0,415804,0,0,0,0.0,1.0,0.0,0.6
+5,Food City 500,2024-03-17,Busch Light,Ross Chastain,Trackhouse Racing,15,0,5_Busch Light,0.0,0.0,0.0,0.0,0.0,415804,0,0,0,0.0,0.0,0.0,0.0
+5,Food City 500,2024-03-17,FedEx,Denny Hamlin,Joe Gibbs Racing,1,163,5_FedEx,0.0,0.0,0.0,0.0,0.0,415804,1,149668,2289,35.9948,7.0,0.0,5.0
+5,Food City 500,2024-03-17,McDonald's,Bubba Wallace,23XI Racing,29,15,5_McDonald's,0.0,0.0,0.0,0.0,0.0,415804,0,0,0,0.0,0.0,0.0,0.0
+5,Food City 500,2024-03-17,NAPA,Chase Elliott,Hendrick Motorsports,8,5,5_NAPA,0.0,0.0,0.0,0.0,0.0,415804,0,0,0,0.0,3.0,0.0,2.0
+6,Echopark Automotive Grand Prix,2024-03-24,Ally,Alex Bowman,Hendrick Motorsports,4,0,6_Ally,0.0,0.0,0.0,0.0,0.0,411505,1,99486,1888,24.1761,0.0,0.0,0.0
+6,Echopark Automotive Grand Prix,2024-03-24,Busch Light,Ross Chastain,Trackhouse Racing,7,10,6_Busch Light,0.0,0.0,0.0,0.0,0.0,411505,0,0,0,0.0,0.0,0.0,0.0
+6,Echopark Automotive Grand Prix,2024-03-24,FedEx,Denny Hamlin,Joe Gibbs Racing,14,3,6_FedEx,0.0,0.0,0.0,0.0,0.0,411505,0,0,0,0.0,1.0,0.0,0.6
+6,Echopark Automotive Grand Prix,2024-03-24,McDonald's,Bubba Wallace,23XI Racing,15,0,6_McDonald's,0.0,0.0,0.0,0.0,0.0,411505,0,0,0,0.0,1.0,0.0,0.6
+6,Echopark Automotive Grand Prix,2024-03-24,NAPA,Chase Elliott,Hendrick Motorsports,16,0,6_NAPA,0.0,0.0,0.0,0.0,0.0,411505,1,99486,1888,24.1761,1.0,0.0,0.6
+7,Toyota Owners 400,2024-03-31,Ally,Alex Bowman,Hendrick Motorsports,17,0,7_Ally,0.0,0.0,0.0,0.0,0.0,400473,1,125196,1046,31.262,0.0,0.0,0.0
+7,Toyota Owners 400,2024-03-31,Busch Light,Ross Chastain,Trackhouse Racing,15,0,7_Busch Light,0.0,0.0,0.0,0.0,0.0,400473,0,0,0,0.0,0.0,0.0,0.0
+7,Toyota Owners 400,2024-03-31,FedEx,Denny Hamlin,Joe Gibbs Racing,1,17,7_FedEx,0.0,0.0,0.0,0.0,0.0,400473,1,125196,1046,31.262,7.0,0.0,5.6
+7,Toyota Owners 400,2024-03-31,McDonald's,Bubba Wallace,23XI Racing,13,2,7_McDonald's,1.0,1.0,1.0,0.0,1.0,400473,1,125196,1046,31.262,2.0,0.0,1.4
+7,Toyota Owners 400,2024-03-31,NAPA,Chase Elliott,Hendrick Motorsports,5,5,7_NAPA,0.0,0.0,0.0,0.0,0.0,400473,0,0,0,0.0,1.0,0.0,0.6
+8,Cook Out 400 (Martinsville),2024-04-07,Ally,Alex Bowman,Hendrick Motorsports,8,0,8_Ally,0.0,0.0,0.0,0.0,0.0,360891,0,0,0,0.0,0.0,0.0,0.0
+8,Cook Out 400 (Martinsville),2024-04-07,Busch Light,Ross Chastain,Trackhouse Racing,14,0,8_Busch Light,0.0,0.0,0.0,0.0,0.0,360891,0,0,0,0.0,0.0,0.0,0.0
+8,Cook Out 400 (Martinsville),2024-04-07,FedEx,Denny Hamlin,Joe Gibbs Racing,11,66,8_FedEx,0.0,0.0,0.0,0.0,0.0,360891,1,121023,1265,33.5345,0.0,0.0,0.0
+8,Cook Out 400 (Martinsville),2024-04-07,McDonald's,Bubba Wallace,23XI Racing,4,0,8_McDonald's,1.0,1.0,1.0,0.0,1.0,360891,0,0,0,0.0,0.0,0.0,0.0
+8,Cook Out 400 (Martinsville),2024-04-07,NAPA,Chase Elliott,Hendrick Motorsports,3,64,8_NAPA,0.0,0.0,0.0,0.0,0.0,360891,1,121023,1265,33.5345,0.0,0.0,0.0
+9,Autotrader EchoPark Automotive 400,2024-04-14,Ally,Alex Bowman,Hendrick Motorsports,37,0,9_Ally,1.0,1.0,1.0,0.0,1.0,798981,1,99486,1888,12.4516,1.0,0.0,1.0
+9,Autotrader EchoPark Automotive 400,2024-04-14,Busch Light,Ross Chastain,Trackhouse Racing,32,33,9_Busch Light,0.0,0.0,0.0,0.0,0.0,798981,0,0,0,0.0,0.0,0.0,0.0
+9,Autotrader EchoPark Automotive 400,2024-04-14,FedEx,Denny Hamlin,Joe Gibbs Racing,30,37,9_FedEx,1.0,1.0,1.0,0.0,1.0,798981,1,81456,856,10.195,0.0,0.0,0.0
+9,Autotrader EchoPark Automotive 400,2024-04-14,McDonald's,Bubba Wallace,23XI Racing,7,5,9_McDonald's,2.0,2.0,1.0,0.0,1.0,798981,0,0,0,0.0,0.0,0.0,0.0
+9,Autotrader EchoPark Automotive 400,2024-04-14,NAPA,Chase Elliott,Hendrick Motorsports,1,39,9_NAPA,1.0,1.0,1.0,0.0,1.0,798981,1,99486,1888,12.4516,7.0,0.0,4.8
+10,GEICO 500,2024-04-21,Ally,Alex Bowman,Hendrick Motorsports,5,0,10_Ally,2.0,2.0,1.0,0.0,1.0,909394,0,0,0,0.0,0.0,0.0,0.0
+10,GEICO 500,2024-04-21,Busch Light,Ross Chastain,Trackhouse Racing,13,6,10_Busch Light,0.0,0.0,0.0,0.0,0.0,909394,1,237620,1782,26.1295,1.0,0.0,1.0
+10,GEICO 500,2024-04-21,FedEx,Denny Hamlin,Joe Gibbs Racing,37,4,10_FedEx,0.0,0.0,0.0,0.0,0.0,909394,1,237620,1782,26.1295,1.0,0.0,0.6
+10,GEICO 500,2024-04-21,McDonald's,Bubba Wallace,23XI Racing,36,0,10_McDonald's,0.0,0.0,0.0,0.0,0.0,909394,1,237620,1782,26.1295,0.0,0.0,0.0
+10,GEICO 500,2024-04-21,NAPA,Chase Elliott,Hendrick Motorsports,15,5,10_NAPA,0.0,0.0,0.0,0.0,0.0,909394,1,237620,1782,26.1295,2.0,0.0,1.2
+11,Wurth 400,2024-04-28,Ally,Alex Bowman,Hendrick Motorsports,8,0,11_Ally,1.0,1.0,1.0,0.0,1.0,275821,0,0,0,0.0,1.0,0.0,0.6
+11,Wurth 400,2024-04-28,Busch Light,Ross Chastain,Trackhouse Racing,12,0,11_Busch Light,0.0,0.0,0.0,0.0,0.0,275821,0,0,0,0.0,0.0,0.0,0.0
+11,Wurth 400,2024-04-28,FedEx,Denny Hamlin,Joe Gibbs Racing,1,136,11_FedEx,0.0,0.0,0.0,0.0,0.0,275821,2,79916,1422,28.9739,4.0,0.0,2.6
+11,Wurth 400,2024-04-28,McDonald's,Bubba Wallace,23XI Racing,32,1,11_McDonald's,2.0,2.0,1.0,0.0,1.0,275821,0,0,0,0.0,1.0,0.0,0.6
+11,Wurth 400,2024-04-28,NAPA,Chase Elliott,Hendrick Motorsports,5,0,11_NAPA,1.0,1.0,1.0,0.0,1.0,275821,0,0,0,0.0,0.0,0.0,0.0
+12,Advent Health 400,2024-05-05,Ally,Alex Bowman,Hendrick Motorsports,7,0,12_Ally,1.0,1.0,1.0,0.0,1.0,534117,0,0,0,0.0,0.0,0.0,0.0
+12,Advent Health 400,2024-05-05,Busch Light,Ross Chastain,Trackhouse Racing,19,43,12_Busch Light,1.0,1.0,1.0,0.0,1.0,534117,1,178015,2277,33.3288,0.0,0.0,0.0
+12,Advent Health 400,2024-05-05,FedEx,Denny Hamlin,Joe Gibbs Racing,5,71,12_FedEx,0.0,0.0,0.0,0.0,0.0,534117,1,178015,2277,33.3288,0.0,0.0,0.0
+12,Advent Health 400,2024-05-05,McDonald's,Bubba Wallace,23XI Racing,17,0,12_McDonald's,1.0,1.0,1.0,0.0,1.0,534117,1,178015,2277,33.3288,0.0,0.0,0.0
+12,Advent Health 400,2024-05-05,NAPA,Chase Elliott,Hendrick Motorsports,3,0,12_NAPA,0.0,0.0,0.0,0.0,0.0,534117,0,0,0,0.0,0.0,0.0,0.0
+13,Goodyear 400,2024-05-12,Ally,Alex Bowman,Hendrick Motorsports,8,0,13_Ally,2.0,2.0,1.0,0.0,1.0,494932,0,0,0,0.0,0.0,0.0,0.0
+13,Goodyear 400,2024-05-12,Busch Light,Ross Chastain,Trackhouse Racing,11,0,13_Busch Light,3.0,3.0,1.0,1.0,1.33,494932,0,0,0,0.0,1.0,0.0,0.4
+13,Goodyear 400,2024-05-12,FedEx,Denny Hamlin,Joe Gibbs Racing,4,1,13_FedEx,0.0,0.0,0.0,0.0,0.0,494932,0,0,0,0.0,1.0,0.0,0.6
+13,Goodyear 400,2024-05-12,McDonald's,Bubba Wallace,23XI Racing,7,6,13_McDonald's,3.0,3.0,1.0,0.0,1.0,494932,0,0,0,0.0,0.0,0.0,0.0
+13,Goodyear 400,2024-05-12,NAPA,Chase Elliott,Hendrick Motorsports,12,0,13_NAPA,1.0,1.0,1.0,0.0,1.0,494932,0,0,0,0.0,1.0,0.0,0.6
+14,Coca-Cola 600,2024-05-26,Ally,Alex Bowman,Hendrick Motorsports,9,0,14_Ally,0.0,0.0,0.0,0.0,0.0,384302,0,0,0,0.0,0.0,0.0,0.0
+14,Coca-Cola 600,2024-05-26,Busch Light,Ross Chastain,Trackhouse Racing,8,10,14_Busch Light,0.0,0.0,0.0,0.0,0.0,384302,1,119026,1323,30.972,0.0,0.0,0.0
+14,Coca-Cola 600,2024-05-26,FedEx,Denny Hamlin,Joe Gibbs Racing,5,0,14_FedEx,0.0,0.0,0.0,0.0,0.0,384302,0,0,0,0.0,2.0,0.0,1.0
+14,Coca-Cola 600,2024-05-26,McDonald's,Bubba Wallace,23XI Racing,11,0,14_McDonald's,1.0,1.0,1.0,4.0,5.0,384302,0,0,0,0.0,0.0,0.0,0.0
+14,Coca-Cola 600,2024-05-26,NAPA,Chase Elliott,Hendrick Motorsports,7,2,14_NAPA,2.0,2.0,1.0,0.0,1.0,384302,0,0,0,0.0,5.0,0.0,3.0
+15,Enjoy Illinois 300 presented by Ticketsmarter,2024-06-02,Ally,Alex Bowman,Hendrick Motorsports,28,0,15_Ally,1.0,1.0,1.0,0.0,1.0,110106,0,0,0,0.0,0.0,0.0,0.0
+15,Enjoy Illinois 300 presented by Ticketsmarter,2024-06-02,Busch Light,Ross Chastain,Trackhouse Racing,12,0,15_Busch Light,0.0,0.0,0.0,0.0,0.0,110106,0,0,0,0.0,0.0,0.0,0.0
+15,Enjoy Illinois 300 presented by Ticketsmarter,2024-06-02,FedEx,Denny Hamlin,Joe Gibbs Racing,2,0,15_FedEx,0.0,0.0,0.0,0.0,0.0,110106,0,0,0,0.0,0.0,0.0,0.0
+15,Enjoy Illinois 300 presented by Ticketsmarter,2024-06-02,McDonald's,Bubba Wallace,23XI Racing,21,0,15_McDonald's,0.0,0.0,0.0,0.0,0.0,110106,0,0,0,0.0,0.0,0.0,0.0
+15,Enjoy Illinois 300 presented by Ticketsmarter,2024-06-02,NAPA,Chase Elliott,Hendrick Motorsports,13,0,15_NAPA,1.0,119.0,119.0,42.0,161.0,110106,1,91344,1261,82.9601,0.0,0.0,0.0
+16,Toyota-Save Mart 350,2024-06-09,Ally,Alex Bowman,Hendrick Motorsports,15,0,16_Ally,0.0,0.0,0.0,0.0,0.0,483750,0,0,0,0.0,0.0,0.0,0.0
+16,Toyota-Save Mart 350,2024-06-09,Busch Light,Ross Chastain,Trackhouse Racing,5,0,16_Busch Light,0.0,0.0,0.0,0.0,0.0,483750,0,0,0,0.0,0.0,0.0,0.0
+16,Toyota-Save Mart 350,2024-06-09,FedEx,Denny Hamlin,Joe Gibbs Racing,38,0,16_FedEx,0.0,0.0,0.0,0.0,0.0,483750,1,144133,1617,29.7949,4.0,0.0,2.2
+16,Toyota-Save Mart 350,2024-06-09,McDonald's,Bubba Wallace,23XI Racing,20,0,16_McDonald's,0.0,0.0,0.0,0.0,0.0,483750,0,0,0,0.0,0.0,0.0,0.0
+16,Toyota-Save Mart 350,2024-06-09,NAPA,Chase Elliott,Hendrick Motorsports,4,3,16_NAPA,0.0,0.0,0.0,0.0,0.0,483750,1,144133,1617,29.7949,1.0,0.0,1.0
+17,Iowa Corn 350 Powered By Ethanol,2024-06-16,Ally,Alex Bowman,Hendrick Motorsports,8,0,17_Ally,4.0,17.0,4.25,37.0,13.5,380702,0,0,0,0.0,0.0,0.0,0.0
+17,Iowa Corn 350 Powered By Ethanol,2024-06-16,Busch Light,Ross Chastain,Trackhouse Racing,11,0,17_Busch Light,0.0,0.0,0.0,0.0,0.0,380702,0,0,0,0.0,0.0,0.0,0.0
+17,Iowa Corn 350 Powered By Ethanol,2024-06-16,FedEx,Denny Hamlin,Joe Gibbs Racing,24,0,17_FedEx,0.0,0.0,0.0,0.0,0.0,380702,1,109911,1734,28.8706,0.0,0.0,0.0
+17,Iowa Corn 350 Powered By Ethanol,2024-06-16,McDonald's,Bubba Wallace,23XI Racing,17,0,17_McDonald's,0.0,0.0,0.0,0.0,0.0,380702,0,0,0,0.0,0.0,0.0,0.0
+17,Iowa Corn 350 Powered By Ethanol,2024-06-16,NAPA,Chase Elliott,Hendrick Motorsports,3,1,17_NAPA,0.0,0.0,0.0,0.0,0.0,380702,0,0,0,0.0,0.0,0.0,0.0
+18,USA Today 301,2024-06-23,Ally,Alex Bowman,Hendrick Motorsports,36,0,18_Ally,1.0,1.0,1.0,0.0,1.0,96971,0,0,0,0.0,2.0,0.0,1.6
+18,USA Today 301,2024-06-23,Busch Light,Ross Chastain,Trackhouse Racing,10,0,18_Busch Light,1.0,1.0,1.0,2.0,3.0,96971,0,0,0,0.0,0.0,0.0,0.0
+18,USA Today 301,2024-06-23,FedEx,Denny Hamlin,Joe Gibbs Racing,24,43,18_FedEx,0.0,0.0,0.0,0.0,0.0,96971,0,0,0,0.0,0.0,0.0,0.0
+18,USA Today 301,2024-06-23,McDonald's,Bubba Wallace,23XI Racing,34,0,18_McDonald's,0.0,0.0,0.0,0.0,0.0,96971,1,3501,80,3.6104,0.0,0.0,0.0
+18,USA Today 301,2024-06-23,NAPA,Chase Elliott,Hendrick Motorsports,18,41,18_NAPA,1.0,1.0,1.0,0.0,1.0,96971,0,0,0,0.0,4.0,0.0,2.6
+19,Ally 400,2024-06-30,Ally,Alex Bowman,Hendrick Motorsports,14,0,19_Ally,9.0,9.0,1.0,3.0,1.33,555481,5,530441,6845,95.4922,0.0,0.0,0.0
+19,Ally 400,2024-06-30,Busch Light,Ross Chastain,Trackhouse Racing,33,45,19_Busch Light,3.0,3.0,1.0,0.0,1.0,555481,0,0,0,0.0,1.0,0.0,0.6
+19,Ally 400,2024-06-30,FedEx,Denny Hamlin,Joe Gibbs Racing,12,70,19_FedEx,0.0,0.0,0.0,0.0,0.0,555481,1,30814,439,5.5473,4.0,0.0,2.4
+19,Ally 400,2024-06-30,McDonald's,Bubba Wallace,23XI Racing,7,0,19_McDonald's,3.0,3.0,1.0,1.0,1.33,555481,0,0,0,0.0,2.0,0.0,1.2
+19,Ally 400,2024-06-30,NAPA,Chase Elliott,Hendrick Motorsports,18,0,19_NAPA,0.0,0.0,0.0,0.0,0.0,555481,0,0,0,0.0,2.0,0.0,1.2
+20,Grant Park 165,2024-07-07,Ally,Alex Bowman,Hendrick Motorsports,1,8,20_Ally,1.0,0.0,0.0,12.0,12.0,937590,2,529967,6874,56.5244,9.0,0.0,6.4
+20,Grant Park 165,2024-07-07,Busch Light,Ross Chastain,Trackhouse Racing,22,0,20_Busch Light,0.0,0.0,0.0,0.0,0.0,937590,0,0,0,0.0,0.0,0.0,0.0
+20,Grant Park 165,2024-07-07,FedEx,Denny Hamlin,Joe Gibbs Racing,30,0,20_FedEx,0.0,0.0,0.0,0.0,0.0,937590,0,0,0,0.0,2.0,0.0,1.2
+20,Grant Park 165,2024-07-07,McDonald's,Bubba Wallace,23XI Racing,13,0,20_McDonald's,1.0,188.0,188.0,62.0,250.0,937590,1,205933,2972,21.9641,5.0,0.0,3.2
+20,Grant Park 165,2024-07-07,NAPA,Chase Elliott,Hendrick Motorsports,21,0,20_NAPA,1.0,0.0,0.0,27.0,27.0,937590,0,0,0,0.0,2.0,0.0,1.4
+21,The Great American Getaway 400,2024-07-14,Ally,Alex Bowman,Hendrick Motorsports,3,0,21_Ally,0.0,0.0,0.0,0.0,0.0,240386,1,7372,116,3.0667,2.0,0.0,1.4
+21,The Great American Getaway 400,2024-07-14,Busch Light,Ross Chastain,Trackhouse Racing,36,0,21_Busch Light,0.0,0.0,0.0,0.0,0.0,240386,0,0,0,0.0,0.0,0.0,0.0
+21,The Great American Getaway 400,2024-07-14,FedEx,Denny Hamlin,Joe Gibbs Racing,2,31,21_FedEx,0.0,0.0,0.0,0.0,0.0,240386,1,7372,116,3.0667,3.0,0.0,2.6
+21,The Great American Getaway 400,2024-07-14,McDonald's,Bubba Wallace,23XI Racing,10,0,21_McDonald's,0.0,0.0,0.0,0.0,0.0,240386,0,0,0,0.0,2.0,0.0,1.2000000000000002
+21,The Great American Getaway 400,2024-07-14,NAPA,Chase Elliott,Hendrick Motorsports,9,0,21_NAPA,1.0,1.0,1.0,0.0,1.0,240386,0,0,0,0.0,0.0,0.0,0.0
+22,Brickyard 400,2024-07-21,Ally,Alex Bowman,Hendrick Motorsports,31,0,22_Ally,1.0,1.0,1.0,0.0,1.0,546831,0,0,0,0.0,0.0,0.0,0.0
+22,Brickyard 400,2024-07-21,Busch Light,Ross Chastain,Trackhouse Racing,15,8,22_Busch Light,0.0,0.0,0.0,0.0,0.0,546831,0,0,0,0.0,2.0,0.0,1.6
+22,Brickyard 400,2024-07-21,FedEx,Denny Hamlin,Joe Gibbs Racing,32,21,22_FedEx,1.0,1.0,1.0,1.0,2.0,546831,1,213802,2614,39.0984,3.0,0.0,2.2
+22,Brickyard 400,2024-07-21,McDonald's,Bubba Wallace,23XI Racing,5,26,22_McDonald's,0.0,0.0,0.0,0.0,0.0,546831,1,213802,2614,39.0984,3.0,0.0,2.2
+22,Brickyard 400,2024-07-21,NAPA,Chase Elliott,Hendrick Motorsports,10,1,22_NAPA,3.0,186.0,62.0,39.0,75.0,546831,1,213802,2614,39.0984,5.0,0.0,3.0
+23,Cook Out 400 (Richmond),2024-08-11,Ally,Alex Bowman,Hendrick Motorsports,28,0,23_Ally,0.0,0.0,0.0,0.0,0.0,555831,0,0,0,0.0,0.0,0.0,0.0
+23,Cook Out 400 (Richmond),2024-08-11,Busch Light,Ross Chastain,Trackhouse Racing,5,0,23_Busch Light,0.0,0.0,0.0,0.0,0.0,555831,1,115096,1017,20.707,0.0,0.0,0.0
+23,Cook Out 400 (Richmond),2024-08-11,FedEx,Denny Hamlin,Joe Gibbs Racing,2,124,23_FedEx,0.0,0.0,0.0,0.0,0.0,555831,1,153846,1543,27.6786,0.0,0.0,0.0
+23,Cook Out 400 (Richmond),2024-08-11,McDonald's,Bubba Wallace,23XI Racing,4,0,23_McDonald's,0.0,0.0,0.0,0.0,0.0,555831,1,115096,1017,20.707,0.0,0.0,0.0
+23,Cook Out 400 (Richmond),2024-08-11,NAPA,Chase Elliott,Hendrick Motorsports,9,5,23_NAPA,2.0,28.0,14.0,16.0,22.0,555831,0,0,0,0.0,0.0,0.0,0.0
+24,FireKeepers Casino 400,2024-08-19,Ally,Alex Bowman,Hendrick Motorsports,27,0,24_Ally,0.0,0.0,0.0,0.0,0.0,460184,0,0,0,0.0,0.0,0.0,0.0
+24,FireKeepers Casino 400,2024-08-19,Busch Light,Ross Chastain,Trackhouse Racing,25,4,24_Busch Light,2.0,2.0,1.0,0.0,1.0,460184,1,176781,2177,38.4153,2.0,0.0,1.2
+24,FireKeepers Casino 400,2024-08-19,FedEx,Denny Hamlin,Joe Gibbs Racing,9,0,24_FedEx,1.0,1.0,1.0,0.0,1.0,460184,1,176781,2177,38.4153,1.0,0.0,0.8
+24,FireKeepers Casino 400,2024-08-19,McDonald's,Bubba Wallace,23XI Racing,26,5,24_McDonald's,1.0,25.0,25.0,23.0,48.0,460184,0,0,0,0.0,1.0,0.0,1.0
+24,FireKeepers Casino 400,2024-08-19,NAPA,Chase Elliott,Hendrick Motorsports,15,29,24_NAPA,0.0,0.0,0.0,0.0,0.0,460184,1,176781,2177,38.4153,0.0,0.0,0.0
+25,Coke Zero Sugar 400,2024-08-24,Ally,Alex Bowman,Hendrick Motorsports,16,0,25_Ally,1.0,1.0,1.0,0.0,1.0,797651,0,0,0,0.0,0.0,0.0,0.0
+25,Coke Zero Sugar 400,2024-08-24,Busch Light,Ross Chastain,Trackhouse Racing,12,0,25_Busch Light,0.0,0.0,0.0,0.0,0.0,797651,0,0,0,0.0,0.0,0.0,0.0
+25,Coke Zero Sugar 400,2024-08-24,FedEx,Denny Hamlin,Joe Gibbs Racing,38,0,25_FedEx,0.0,0.0,0.0,0.0,0.0,797651,0,0,0,0.0,2.0,0.0,1.4
+25,Coke Zero Sugar 400,2024-08-24,McDonald's,Bubba Wallace,23XI Racing,6,16,25_McDonald's,0.0,0.0,0.0,0.0,0.0,797651,1,55516,781,6.9599,1.0,0.0,0.6
+25,Coke Zero Sugar 400,2024-08-24,NAPA,Chase Elliott,Hendrick Motorsports,36,0,25_NAPA,0.0,0.0,0.0,0.0,0.0,797651,0,0,0,0.0,0.0,0.0,0.0
+26,Cook Out Southern 500,2024-09-01,Ally,Alex Bowman,Hendrick Motorsports,19,0,26_Ally,1.0,1.0,1.0,0.0,1.0,469339,0,0,0,0.0,0.0,0.0,0.0
+26,Cook Out Southern 500,2024-09-01,Busch Light,Ross Chastain,Trackhouse Racing,5,3,26_Busch Light,0.0,0.0,0.0,0.0,0.0,469339,0,0,0,0.0,1.0,0.0,0.6
+26,Cook Out Southern 500,2024-09-01,FedEx,Denny Hamlin,Joe Gibbs Racing,7,21,26_FedEx,0.0,0.0,0.0,0.0,0.0,469339,1,168548,2194,35.9118,1.0,0.0,0.6
+26,Cook Out Southern 500,2024-09-01,McDonald's,Bubba Wallace,23XI Racing,16,37,26_McDonald's,0.0,0.0,0.0,0.0,0.0,469339,1,168548,2194,35.9118,5.0,0.0,3.4
+26,Cook Out Southern 500,2024-09-01,NAPA,Chase Elliott,Hendrick Motorsports,11,0,26_NAPA,0.0,0.0,0.0,0.0,0.0,469339,0,0,0,0.0,0.0,0.0,0.0
+27,Quaker State 400 available at Walmart,2024-09-08,Ally,Alex Bowman,Hendrick Motorsports,5,5,27_Ally,0.0,0.0,0.0,0.0,0.0,310902,0,0,0,0.0,0.0,0.0,0.0
+27,Quaker State 400 available at Walmart,2024-09-08,Busch Light,Ross Chastain,Trackhouse Racing,13,13,27_Busch Light,2.0,2.0,1.0,0.0,1.0,310902,0,0,0,0.0,0.0,0.0,0.0
+27,Quaker State 400 available at Walmart,2024-09-08,FedEx,Denny Hamlin,Joe Gibbs Racing,24,0,27_FedEx,0.0,0.0,0.0,0.0,0.0,310902,0,0,0,0.0,1.0,0.0,0.6
+27,Quaker State 400 available at Walmart,2024-09-08,McDonald's,Bubba Wallace,23XI Racing,29,8,27_McDonald's,2.0,2.0,1.0,0.0,1.0,310902,0,0,0,0.0,1.0,0.0,0.8
+27,Quaker State 400 available at Walmart,2024-09-08,NAPA,Chase Elliott,Hendrick Motorsports,8,0,27_NAPA,0.0,0.0,0.0,0.0,0.0,310902,0,0,0,0.0,0.0,0.0,0.0
+28,Go Bowling at the Glen,2024-09-15,Ally,Alex Bowman,Hendrick Motorsports,18,1,28_Ally,0.0,0.0,0.0,0.0,0.0,517761,0,0,0,0.0,0.0,0.0,0.0
+28,Go Bowling at the Glen,2024-09-15,Busch Light,Ross Chastain,Trackhouse Racing,4,51,28_Busch Light,0.0,0.0,0.0,0.0,0.0,517761,1,182839,3164,35.3134,4.0,0.0,3.0
+28,Go Bowling at the Glen,2024-09-15,FedEx,Denny Hamlin,Joe Gibbs Racing,23,0,28_FedEx,0.0,0.0,0.0,0.0,0.0,517761,1,182839,3164,35.3134,0.0,0.0,0.0
+28,Go Bowling at the Glen,2024-09-15,McDonald's,Bubba Wallace,23XI Racing,17,0,28_McDonald's,0.0,0.0,0.0,0.0,0.0,517761,0,0,0,0.0,2.0,0.0,1.4
+28,Go Bowling at the Glen,2024-09-15,NAPA,Chase Elliott,Hendrick Motorsports,19,0,28_NAPA,0.0,0.0,0.0,0.0,0.0,517761,0,0,0,0.0,0.0,0.0,0.0
+29,Bass Pro Shops Night Race,2024-09-21,Ally,Alex Bowman,Hendrick Motorsports,9,34,29_Ally,1.0,1.0,1.0,1.0,2.0,447605,0,0,0,0.0,3.0,0.0,2.2
+29,Bass Pro Shops Night Race,2024-09-21,Busch Light,Ross Chastain,Trackhouse Racing,10,0,29_Busch Light,1.0,0.0,0.0,1.0,1.0,447605,0,0,0,0.0,0.0,0.0,0.0
+29,Bass Pro Shops Night Race,2024-09-21,FedEx,Denny Hamlin,Joe Gibbs Racing,4,0,29_FedEx,1.0,393.0,393.0,201.0,594.0,447605,1,170813,1976,38.1615,1.0,1.0,0.4
+29,Bass Pro Shops Night Race,2024-09-21,McDonald's,Bubba Wallace,23XI Racing,3,1,29_McDonald's,0.0,0.0,0.0,0.0,0.0,447605,0,0,0,0.0,0.0,0.0,0.0
+29,Bass Pro Shops Night Race,2024-09-21,NAPA,Chase Elliott,Hendrick Motorsports,2,0,29_NAPA,0.0,0.0,0.0,0.0,0.0,447605,0,0,0,0.0,0.0,0.0,0.0
+30,Hollywood Casino 400 Presented by ESPN Bet,2024-09-29,Ally,Alex Bowman,Hendrick Motorsports,6,6,30_Ally,0.0,0.0,0.0,0.0,0.0,179930,0,0,0,0.0,0.0,0.0,0.0
+30,Hollywood Casino 400 Presented by ESPN Bet,2024-09-29,Busch Light,Ross Chastain,Trackhouse Racing,1,52,30_Busch Light,2.0,2.0,1.0,0.0,1.0,179930,0,0,0,0.0,4.0,0.0,2.4
+30,Hollywood Casino 400 Presented by ESPN Bet,2024-09-29,FedEx,Denny Hamlin,Joe Gibbs Racing,8,1,30_FedEx,1.0,1.0,1.0,0.0,1.0,179930,0,0,0,0.0,0.0,0.0,0.0
+30,Hollywood Casino 400 Presented by ESPN Bet,2024-09-29,McDonald's,Bubba Wallace,23XI Racing,17,0,30_McDonald's,0.0,0.0,0.0,0.0,0.0,179930,0,0,0,0.0,0.0,0.0,0.0
+30,Hollywood Casino 400 Presented by ESPN Bet,2024-09-29,NAPA,Chase Elliott,Hendrick Motorsports,9,0,30_NAPA,1.0,1.0,1.0,0.0,1.0,179930,0,0,0,0.0,0.0,0.0,0.0
+31,YellaWood 500,2024-10-06,Ally,Alex Bowman,Hendrick Motorsports,16,1,31_Ally,0.0,0.0,0.0,0.0,0.0,455583,0,0,0,0.0,0.0,0.0,0.0
+31,YellaWood 500,2024-10-06,Busch Light,Ross Chastain,Trackhouse Racing,40,17,31_Busch Light,1.0,1.0,1.0,0.0,1.0,455583,0,0,0,0.0,0.0,0.0,0.0
+31,YellaWood 500,2024-10-06,FedEx,Denny Hamlin,Joe Gibbs Racing,10,0,31_FedEx,0.0,0.0,0.0,0.0,0.0,455583,1,237680,2669,52.1705,3.0,0.0,2.4000000000000004
+31,YellaWood 500,2024-10-06,McDonald's,Bubba Wallace,23XI Racing,9,3,31_McDonald's,0.0,0.0,0.0,0.0,0.0,455583,0,0,0,0.0,1.0,0.0,0.6
+31,YellaWood 500,2024-10-06,NAPA,Chase Elliott,Hendrick Motorsports,29,1,31_NAPA,1.0,1.0,1.0,0.0,1.0,455583,0,0,0,0.0,0.0,0.0,0.0
+32,Bank of America ROVAL 400,2024-10-13,Ally,Alex Bowman,Hendrick Motorsports,38,5,32_Ally,1.0,2.0,2.0,0.0,2.0,577424,1,121017,1632,20.9581,8.0,0.0,6.0
+32,Bank of America ROVAL 400,2024-10-13,Busch Light,Ross Chastain,Trackhouse Racing,28,0,32_Busch Light,0.0,0.0,0.0,0.0,0.0,577424,0,0,0,0.0,0.0,0.0,0.0
+32,Bank of America ROVAL 400,2024-10-13,FedEx,Denny Hamlin,Joe Gibbs Racing,14,0,32_FedEx,0.0,0.0,0.0,0.0,0.0,577424,1,121017,1632,20.9581,1.0,0.0,1.0
+32,Bank of America ROVAL 400,2024-10-13,McDonald's,Bubba Wallace,23XI Racing,9,0,32_McDonald's,1.0,72.0,72.0,15.0,87.0,577424,1,121017,1632,20.9581,1.0,0.0,0.6
+32,Bank of America ROVAL 400,2024-10-13,NAPA,Chase Elliott,Hendrick Motorsports,5,0,32_NAPA,0.0,0.0,0.0,0.0,0.0,577424,0,0,0,0.0,1.0,0.0,0.6
+33,South Point 400,2024-10-20,Ally,Alex Bowman,Hendrick Motorsports,5,0,33_Ally,1.0,1.0,1.0,0.0,1.0,243428,0,0,0,0.0,1.0,1.0,0.6
+33,South Point 400,2024-10-20,Busch Light,Ross Chastain,Trackhouse Racing,7,0,33_Busch Light,0.0,0.0,0.0,0.0,0.0,243428,0,0,0,0.0,0.0,0.0,0.0
+33,South Point 400,2024-10-20,FedEx,Denny Hamlin,Joe Gibbs Racing,8,4,33_FedEx,0.0,0.0,0.0,0.0,0.0,243428,0,0,0,0.0,1.0,0.0,0.6
+33,South Point 400,2024-10-20,McDonald's,Bubba Wallace,23XI Racing,12,0,33_McDonald's,0.0,0.0,0.0,0.0,0.0,243428,0,0,0,0.0,0.0,0.0,0.0
+33,South Point 400,2024-10-20,NAPA,Chase Elliott,Hendrick Motorsports,33,0,33_NAPA,1.0,1.0,1.0,0.0,1.0,243428,0,0,0,0.0,0.0,0.0,0.0
+34,Straight Talk Wireless 400,2024-10-27,Ally,Alex Bowman,Hendrick Motorsports,7,0,34_Ally,0.0,0.0,0.0,0.0,0.0,460331,0,0,0,0.0,0.0,0.0,0.0
+34,Straight Talk Wireless 400,2024-10-27,Busch Light,Ross Chastain,Trackhouse Racing,33,0,34_Busch Light,1.0,1.0,1.0,1.0,2.0,460331,0,0,0,0.0,0.0,0.0,0.0
+34,Straight Talk Wireless 400,2024-10-27,FedEx,Denny Hamlin,Joe Gibbs Racing,3,21,34_FedEx,0.0,0.0,0.0,0.0,0.0,460331,2,23945,213,5.2017,1.0,0.0,0.6
+34,Straight Talk Wireless 400,2024-10-27,McDonald's,Bubba Wallace,23XI Racing,18,2,34_McDonald's,0.0,0.0,0.0,0.0,0.0,460331,0,0,0,0.0,0.0,0.0,0.0
+34,Straight Talk Wireless 400,2024-10-27,NAPA,Chase Elliott,Hendrick Motorsports,5,81,34_NAPA,2.0,40.0,20.0,14.0,27.0,460331,1,116,0,0.0252,0.0,0.0,0.0
+35,XFINITY 500,2024-11-03,Ally,Alex Bowman,Hendrick Motorsports,13,0,35_Ally,0.0,0.0,0.0,0.0,0.0,163070,0,0,0,0.0,0.0,0.0,0.0
+35,XFINITY 500,2024-11-03,Busch Light,Ross Chastain,Trackhouse Racing,8,0,35_Busch Light,0.0,0.0,0.0,0.0,0.0,163070,0,0,0,0.0,2.0,0.0,1.4
+35,XFINITY 500,2024-11-03,FedEx,Denny Hamlin,Joe Gibbs Racing,5,0,35_FedEx,0.0,0.0,0.0,0.0,0.0,163070,0,0,0,0.0,4.0,0.0,2.4
+35,XFINITY 500,2024-11-03,McDonald's,Bubba Wallace,23XI Racing,18,6,35_McDonald's,0.0,0.0,0.0,0.0,0.0,163070,0,0,0,0.0,1.0,0.0,0.8
+35,XFINITY 500,2024-11-03,NAPA,Chase Elliott,Hendrick Motorsports,2,129,35_NAPA,0.0,0.0,0.0,0.0,0.0,163070,0,0,0,0.0,1.0,0.0,0.4
+36,Cup Series Championship,2024-11-10,Ally,Alex Bowman,Hendrick Motorsports,14,1,36_Ally,0.0,0.0,0.0,0.0,0.0,385488,0,0,0,0.0,2.0,0.0,1.2
+36,Cup Series Championship,2024-11-10,Busch Light,Ross Chastain,Trackhouse Racing,19,0,36_Busch Light,0.0,0.0,0.0,0.0,0.0,385488,0,0,0,0.0,0.0,0.0,0.0
+36,Cup Series Championship,2024-11-10,FedEx,Denny Hamlin,Joe Gibbs Racing,11,0,36_FedEx,0.0,0.0,0.0,0.0,0.0,385488,0,0,0,0.0,5.0,3.0,2.8
+36,Cup Series Championship,2024-11-10,McDonald's,Bubba Wallace,23XI Racing,7,0,36_McDonald's,0.0,0.0,0.0,0.0,0.0,385488,0,0,0,0.0,0.0,0.0,0.0
+36,Cup Series Championship,2024-11-10,NAPA,Chase Elliott,Hendrick Motorsports,8,7,36_NAPA,0.0,0.0,0.0,0.0,0.0,385488,0,0,0,0.0,1.0,0.0,0.6

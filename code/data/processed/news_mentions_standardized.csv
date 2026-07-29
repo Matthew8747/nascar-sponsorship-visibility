@@ -1,0 +1,84 @@
+sponsor,race_name,race_number,total_mentions,primary_mentions,weighted_mentions,merge_key
+Ally,Daytona 500,1,6,0,4.0,1_Ally
+Ally,Food City 500,5,1,0,0.6,5_Ally
+Ally,Autotrader EchoPark Automotive 400,9,1,0,1.0,9_Ally
+Ally,Wurth 400,11,1,0,0.6,11_Ally
+Ally,USA Today 301,18,2,0,1.6,18_Ally
+Ally,Grant Park 165,20,9,0,6.4,20_Ally
+Ally,The Great American Getaway 400,21,2,0,1.4,21_Ally
+Ally,Bass Pro Shops Night Race,29,3,0,2.2,29_Ally
+Ally,Bank of America ROVAL 400,32,8,0,6.0,32_Ally
+Ally,South Point 400,33,1,1,0.6,33_Ally
+Ally,Cup Series Championship,36,2,0,1.2,36_Ally
+Busch Light,Daytona 500,1,9,1,6.6,1_Busch Light
+Busch Light,Ambetter Health 400,2,1,0,0.4,2_Busch Light
+Busch Light,Pennzoil 400 presented by Jiffy Lube,3,1,0,1.0,3_Busch Light
+Busch Light,GEICO 500,10,1,0,1.0,10_Busch Light
+Busch Light,Goodyear 400,13,1,0,0.4,13_Busch Light
+Busch Light,Ally 400,19,1,0,0.6,19_Busch Light
+Busch Light,Brickyard 400,22,2,0,1.6,22_Busch Light
+Busch Light,FireKeepers Casino 400,24,2,0,1.2,24_Busch Light
+Busch Light,Cook Out Southern 500,26,1,0,0.6,26_Busch Light
+Busch Light,Go Bowling at the Glen,28,4,0,3.0,28_Busch Light
+Busch Light,Hollywood Casino 400 Presented by ESPN Bet,30,4,0,2.4,30_Busch Light
+Busch Light,XFINITY 500,35,2,0,1.4,35_Busch Light
+FedEx,Daytona 500,1,6,1,4.0,1_FedEx
+FedEx,Ambetter Health 400,2,3,0,1.7999999999999998,2_FedEx
+FedEx,Shriners Childrens 500,4,1,0,0.6,4_FedEx
+FedEx,Food City 500,5,7,0,5.0,5_FedEx
+FedEx,Echopark Automotive Grand Prix,6,1,0,0.6,6_FedEx
+FedEx,Toyota Owners 400,7,7,0,5.6,7_FedEx
+FedEx,GEICO 500,10,1,0,0.6,10_FedEx
+FedEx,Wurth 400,11,4,0,2.6,11_FedEx
+FedEx,Goodyear 400,13,1,0,0.6,13_FedEx
+FedEx,Coca-Cola 600,14,2,0,1.0,14_FedEx
+FedEx,Toyota-Save Mart 350,16,4,0,2.2,16_FedEx
+FedEx,Ally 400,19,4,0,2.4,19_FedEx
+FedEx,Grant Park 165,20,2,0,1.2,20_FedEx
+FedEx,The Great American Getaway 400,21,3,0,2.6,21_FedEx
+FedEx,Brickyard 400,22,3,0,2.2,22_FedEx
+FedEx,FireKeepers Casino 400,24,1,0,0.8,24_FedEx
+FedEx,Coke Zero Sugar 400,25,2,0,1.4,25_FedEx
+FedEx,Cook Out Southern 500,26,1,0,0.6,26_FedEx
+FedEx,Quaker State 400 available at Walmart,27,1,0,0.6,27_FedEx
+FedEx,Bass Pro Shops Night Race,29,1,1,0.4,29_FedEx
+FedEx,YellaWood 500,31,3,0,2.4000000000000004,31_FedEx
+FedEx,Bank of America ROVAL 400,32,1,0,1.0,32_FedEx
+FedEx,South Point 400,33,1,0,0.6,33_FedEx
+FedEx,Straight Talk Wireless 400,34,1,0,0.6,34_FedEx
+FedEx,XFINITY 500,35,4,0,2.4,35_FedEx
+FedEx,Cup Series Championship,36,5,3,2.8,36_FedEx
+McDonald's,Daytona 500,1,3,0,2.6,1_McDonald's
+McDonald's,Ambetter Health 400,2,1,0,0.6,2_McDonald's
+McDonald's,Echopark Automotive Grand Prix,6,1,0,0.6,6_McDonald's
+McDonald's,Toyota Owners 400,7,2,0,1.4,7_McDonald's
+McDonald's,Wurth 400,11,1,0,0.6,11_McDonald's
+McDonald's,Ally 400,19,2,0,1.2,19_McDonald's
+McDonald's,Grant Park 165,20,5,0,3.2,20_McDonald's
+McDonald's,The Great American Getaway 400,21,2,0,1.2000000000000002,21_McDonald's
+McDonald's,Brickyard 400,22,3,0,2.2,22_McDonald's
+McDonald's,FireKeepers Casino 400,24,1,0,1.0,24_McDonald's
+McDonald's,Coke Zero Sugar 400,25,1,0,0.6,25_McDonald's
+McDonald's,Cook Out Southern 500,26,5,0,3.4,26_McDonald's
+McDonald's,Quaker State 400 available at Walmart,27,1,0,0.8,27_McDonald's
+McDonald's,Go Bowling at the Glen,28,2,0,1.4,28_McDonald's
+McDonald's,YellaWood 500,31,1,0,0.6,31_McDonald's
+McDonald's,Bank of America ROVAL 400,32,1,0,0.6,32_McDonald's
+McDonald's,XFINITY 500,35,1,0,0.8,35_McDonald's
+NAPA,Daytona 500,1,6,1,3.6,1_NAPA
+NAPA,Ambetter Health 400,2,2,0,1.2,2_NAPA
+NAPA,Food City 500,5,3,0,2.0,5_NAPA
+NAPA,Echopark Automotive Grand Prix,6,1,0,0.6,6_NAPA
+NAPA,Toyota Owners 400,7,1,0,0.6,7_NAPA
+NAPA,Autotrader EchoPark Automotive 400,9,7,0,4.8,9_NAPA
+NAPA,GEICO 500,10,2,0,1.2,10_NAPA
+NAPA,Goodyear 400,13,1,0,0.6,13_NAPA
+NAPA,Coca-Cola 600,14,5,0,3.0,14_NAPA
+NAPA,Toyota-Save Mart 350,16,1,0,1.0,16_NAPA
+NAPA,USA Today 301,18,4,0,2.6,18_NAPA
+NAPA,Ally 400,19,2,0,1.2,19_NAPA
+NAPA,Grant Park 165,20,2,0,1.4,20_NAPA
+NAPA,Brickyard 400,22,5,0,3.0,22_NAPA
+NAPA,Bank of America ROVAL 400,32,1,0,0.6,32_NAPA
+NAPA,XFINITY 500,35,1,0,0.4,35_NAPA
+NAPA,Cup Series Championship,36,1,0,0.6,36_NAPA

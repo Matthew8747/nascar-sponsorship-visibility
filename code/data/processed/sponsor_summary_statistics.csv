@@ -1,0 +1,6 @@
+sponsor,finish_position_mean,finish_position_median,finish_position_std,finish_position_min,finish_position_max,laps_led_sum,laps_led_mean,reddit_mentions_sum,reddit_mentions_mean,reddit_mentions_std,youtube_sponsor_views_sum,youtube_sponsor_views_mean,news_total_mentions_sum,news_total_mentions_mean,top_5_rate,win_count
+Ally,14.75,13.5,10.6,1,38,67,1.86,30,0.83,1.63,1512965,42026.81,36,1.0,22.2,1
+Busch Light,14.94,12.0,10.16,1,40,311,8.64,19,0.53,0.88,1009377,28038.25,29,0.81,16.7,1
+FedEx,13.89,10.5,11.63,1,38,943,26.19,7,0.19,0.47,2981264,82812.89,70,1.94,33.3,3
+McDonald's,15.28,14.0,9.64,3,36,139,3.86,20,0.56,0.88,1424244,39562.33,33,0.92,16.7,0
+NAPA,11.72,9.5,8.5,1,36,431,11.97,20,0.56,0.77,1450549,40293.03,45,1.25,30.6,1

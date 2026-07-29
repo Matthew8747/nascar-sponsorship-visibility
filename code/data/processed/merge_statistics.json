@@ -1,0 +1,18 @@
+{
+  "merge_date": "2026-07-22T15:42:55.705692",
+  "merge_strategy": "left join onto 36 x 5 race-sponsor base",
+  "merge_key": "race_number_sponsor",
+  "total_rows": 180,
+  "unique_races": 36,
+  "unique_sponsors": 5,
+  "source_rows": {
+    "reddit": 63,
+    "youtube": 180,
+    "news": 83
+  },
+  "reddit_match_rate": 0.35,
+  "youtube_match_rate": 1.0,
+  "news_match_rate": 0.46111111111111114,
+  "unmatched_fill_value": 0,
+  "unmatched_fill_rationale": "no coverage found is a real measurement of zero, not missing data"
+}

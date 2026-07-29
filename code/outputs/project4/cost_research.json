@@ -1,0 +1,77 @@
+{
+  "FedEx": {
+    "team": "Joe Gibbs Racing",
+    "driver": "Denny Hamlin",
+    "tier": "primary",
+    "team_tier": "top",
+    "estimated_cost_low": 15000000,
+    "estimated_cost_high": 22000000,
+    "estimated_cost_mid": 18500000,
+    "sources": [
+      "Forbes NASCAR sponsorship coverage",
+      "Sports Business Journal, Joe Gibbs Racing partnership reporting"
+    ],
+    "confidence": "medium-high",
+    "notes": "Long-running JGR primary sponsor on a championship-caliber car. Premium pricing expected."
+  },
+  "NAPA": {
+    "team": "Hendrick Motorsports",
+    "driver": "Chase Elliott",
+    "tier": "primary",
+    "team_tier": "top",
+    "estimated_cost_low": 18000000,
+    "estimated_cost_high": 25000000,
+    "estimated_cost_mid": 21500000,
+    "sources": [
+      "Hendrick Motorsports partnership announcements",
+      "Forbes team valuations"
+    ],
+    "confidence": "medium",
+    "notes": "Backs the most popular driver in the garage, which pushes the deal to the top of the range."
+  },
+  "McDonald's": {
+    "team": "23XI Racing",
+    "driver": "Bubba Wallace",
+    "tier": "primary",
+    "team_tier": "mid-to-top",
+    "estimated_cost_low": 10000000,
+    "estimated_cost_high": 18000000,
+    "estimated_cost_mid": 14000000,
+    "sources": [
+      "Sports Business Journal, 23XI Racing commercial reporting",
+      "Comparable mid-tier primary deals"
+    ],
+    "confidence": "medium",
+    "notes": "Primary on the 23XI No. 23. A newer but well-funded team, so mid-to-upper range."
+  },
+  "Ally": {
+    "team": "Hendrick Motorsports",
+    "driver": "Alex Bowman",
+    "tier": "primary",
+    "team_tier": "top",
+    "estimated_cost_low": 12000000,
+    "estimated_cost_high": 20000000,
+    "estimated_cost_mid": 16000000,
+    "sources": [
+      "Ally NASCAR partnership press releases",
+      "Sports Business Journal coverage"
+    ],
+    "confidence": "medium",
+    "notes": "Multi-year Hendrick deal and title sponsor of the Ally 400. Substantial commitment."
+  },
+  "Busch Light": {
+    "team": "Trackhouse Racing",
+    "driver": "Ross Chastain",
+    "tier": "primary",
+    "team_tier": "mid",
+    "estimated_cost_low": 8000000,
+    "estimated_cost_high": 15000000,
+    "estimated_cost_mid": 11500000,
+    "sources": [
+      "Anheuser-Busch NASCAR activation reporting",
+      "Comparable competitive-tier primary deals"
+    ],
+    "confidence": "low-medium",
+    "notes": "Primary on the Trackhouse No. 1. Competitive mid-tier team, so lower base cost than the Hendrick and JGR deals."
+  }
+}

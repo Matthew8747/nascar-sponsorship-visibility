@@ -1,0 +1,73 @@
+{
+  "analysis_date": "2026-07-22T15:42:55.991047",
+  "dataset_summary": {
+    "total_rows": 180,
+    "unique_races": 36,
+    "unique_sponsors": 5,
+    "date_range": "2024-02-19 to 2024-11-10"
+  },
+  "completeness": {
+    "expected_rows": 180,
+    "missing_combinations": 0,
+    "null_values_by_column": {
+      "race_number": 0,
+      "race_name": 0,
+      "race_date": 0,
+      "sponsor": 0,
+      "driver": 0,
+      "team": 0,
+      "finish_position": 0,
+      "laps_led": 0,
+      "merge_key": 0,
+      "reddit_mentions": 0,
+      "reddit_total_score": 0,
+      "reddit_avg_score": 0,
+      "reddit_total_comments": 0,
+      "reddit_engagement_per_mention": 0,
+      "youtube_total_views": 0,
+      "youtube_sponsor_videos": 0,
+      "youtube_sponsor_views": 0,
+      "youtube_sponsor_likes": 0,
+      "youtube_view_share": 0,
+      "news_total_mentions": 0,
+      "news_primary_mentions": 0,
+      "news_weighted_mentions": 0
+    },
+    "zero_coverage_rows": {
+      "reddit": 117,
+      "youtube_sponsor_videos": 125,
+      "news": 97
+    }
+  },
+  "outliers": {
+    "reddit_mentions": 2,
+    "reddit_total_score": 4,
+    "youtube_total_views": 5,
+    "youtube_sponsor_views": 2,
+    "news_total_mentions": 6
+  },
+  "cross_source_validation": {
+    "win_vs_nonwin_ratio": {
+      "reddit_mentions": 1.26,
+      "youtube_sponsor_views": 3.86,
+      "news_total_mentions": 6.3
+    },
+    "major_vs_regular_ratio": {
+      "reddit_mentions": 0.72,
+      "youtube_total_views": 1.9,
+      "news_total_mentions": 2.72
+    }
+  },
+  "data_quality_flags": [],
+  "known_limitations": [
+    "Race results contain no race-name column; names were joined from the YouTube dataset on race_number and verified against race_date (0 mismatches across 36 races)",
+    "Sponsor identity uses the season-long Primary_Sponsor field, not the per-race car livery; a race where a car ran an alternate paint scheme is still attributed to the primary sponsor",
+    "Reddit data reflects post scores at collection time, not at time of race",
+    "YouTube view counts are measured at collection time and keep accruing after the race",
+    "News mentions limited to English-language sources reachable via search",
+    "Sponsor-video tagging is based on title keywords and may miss or mis-tag videos",
+    "Reddit historical search may miss mentions using unusual spellings or abbreviations",
+    "Reddit coverage is sparse: only 63/180 race-sponsor rows have any mention",
+    "News coverage is sparse: only 83/180 race-sponsor rows have any article"
+  ]
+}

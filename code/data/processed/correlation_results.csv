@@ -1,0 +1,7 @@
+variable_1,variable_2,correlation,p_value,significance
+finish_position,reddit_mentions,0.04,0.5964,
+finish_position,youtube_sponsor_views,-0.007,0.9273,
+finish_position,news_total_mentions,-0.101,0.1763,
+laps_led,reddit_mentions,-0.045,0.5445,
+laps_led,youtube_sponsor_views,0.16,0.0319,**
+laps_led,news_total_mentions,0.245,0.0009,***

@@ -1,0 +1,64 @@
+sponsor,race_name,race_number,mention_count,total_score,avg_score,total_comments,engagement_per_mention,merge_key
+Ally,Pennzoil 400 presented by Jiffy Lube,3,1,1,1.0,0,1.0,3_Ally
+Ally,Autotrader EchoPark Automotive 400,9,1,1,1.0,0,1.0,9_Ally
+Ally,GEICO 500,10,2,2,1.0,0,1.0,10_Ally
+Ally,Wurth 400,11,1,1,1.0,0,1.0,11_Ally
+Ally,Advent Health 400,12,1,1,1.0,0,1.0,12_Ally
+Ally,Goodyear 400,13,2,2,1.0,0,1.0,13_Ally
+Ally,Enjoy Illinois 300 presented by Ticketsmarter,15,1,1,1.0,0,1.0,15_Ally
+Ally,Iowa Corn 350 Powered By Ethanol,17,4,17,4.25,37,13.5,17_Ally
+Ally,USA Today 301,18,1,1,1.0,0,1.0,18_Ally
+Ally,Ally 400,19,9,9,1.0,3,1.33,19_Ally
+Ally,Grant Park 165,20,1,0,0.0,12,12.0,20_Ally
+Ally,Brickyard 400,22,1,1,1.0,0,1.0,22_Ally
+Ally,Coke Zero Sugar 400,25,1,1,1.0,0,1.0,25_Ally
+Ally,Cook Out Southern 500,26,1,1,1.0,0,1.0,26_Ally
+Ally,Bass Pro Shops Night Race,29,1,1,1.0,1,2.0,29_Ally
+Ally,Bank of America ROVAL 400,32,1,2,2.0,0,2.0,32_Ally
+Ally,South Point 400,33,1,1,1.0,0,1.0,33_Ally
+Busch Light,Daytona 500,1,1,1,1.0,0,1.0,1_Busch Light
+Busch Light,Shriners Childrens 500,4,1,1,1.0,0,1.0,4_Busch Light
+Busch Light,Advent Health 400,12,1,1,1.0,0,1.0,12_Busch Light
+Busch Light,Goodyear 400,13,3,3,1.0,1,1.33,13_Busch Light
+Busch Light,USA Today 301,18,1,1,1.0,2,3.0,18_Busch Light
+Busch Light,Ally 400,19,3,3,1.0,0,1.0,19_Busch Light
+Busch Light,FireKeepers Casino 400,24,2,2,1.0,0,1.0,24_Busch Light
+Busch Light,Quaker State 400 available at Walmart,27,2,2,1.0,0,1.0,27_Busch Light
+Busch Light,Bass Pro Shops Night Race,29,1,0,0.0,1,1.0,29_Busch Light
+Busch Light,Hollywood Casino 400 Presented by ESPN Bet,30,2,2,1.0,0,1.0,30_Busch Light
+Busch Light,YellaWood 500,31,1,1,1.0,0,1.0,31_Busch Light
+Busch Light,Straight Talk Wireless 400,34,1,1,1.0,1,2.0,34_Busch Light
+FedEx,Ambetter Health 400,2,2,2,1.0,0,1.0,2_FedEx
+FedEx,Autotrader EchoPark Automotive 400,9,1,1,1.0,0,1.0,9_FedEx
+FedEx,Brickyard 400,22,1,1,1.0,1,2.0,22_FedEx
+FedEx,FireKeepers Casino 400,24,1,1,1.0,0,1.0,24_FedEx
+FedEx,Bass Pro Shops Night Race,29,1,393,393.0,201,594.0,29_FedEx
+FedEx,Hollywood Casino 400 Presented by ESPN Bet,30,1,1,1.0,0,1.0,30_FedEx
+McDonald's,Ambetter Health 400,2,1,1,1.0,0,1.0,2_McDonald's
+McDonald's,Toyota Owners 400,7,1,1,1.0,0,1.0,7_McDonald's
+McDonald's,Cook Out 400 (Martinsville),8,1,1,1.0,0,1.0,8_McDonald's
+McDonald's,Autotrader EchoPark Automotive 400,9,2,2,1.0,0,1.0,9_McDonald's
+McDonald's,Wurth 400,11,2,2,1.0,0,1.0,11_McDonald's
+McDonald's,Advent Health 400,12,1,1,1.0,0,1.0,12_McDonald's
+McDonald's,Goodyear 400,13,3,3,1.0,0,1.0,13_McDonald's
+McDonald's,Coca-Cola 600,14,1,1,1.0,4,5.0,14_McDonald's
+McDonald's,Ally 400,19,3,3,1.0,1,1.33,19_McDonald's
+McDonald's,Grant Park 165,20,1,188,188.0,62,250.0,20_McDonald's
+McDonald's,FireKeepers Casino 400,24,1,25,25.0,23,48.0,24_McDonald's
+McDonald's,Quaker State 400 available at Walmart,27,2,2,1.0,0,1.0,27_McDonald's
+McDonald's,Bank of America ROVAL 400,32,1,72,72.0,15,87.0,32_McDonald's
+NAPA,Ambetter Health 400,2,1,1,1.0,0,1.0,2_NAPA
+NAPA,Autotrader EchoPark Automotive 400,9,1,1,1.0,0,1.0,9_NAPA
+NAPA,Wurth 400,11,1,1,1.0,0,1.0,11_NAPA
+NAPA,Goodyear 400,13,1,1,1.0,0,1.0,13_NAPA
+NAPA,Coca-Cola 600,14,2,2,1.0,0,1.0,14_NAPA
+NAPA,Enjoy Illinois 300 presented by Ticketsmarter,15,1,119,119.0,42,161.0,15_NAPA
+NAPA,USA Today 301,18,1,1,1.0,0,1.0,18_NAPA
+NAPA,Grant Park 165,20,1,0,0.0,27,27.0,20_NAPA
+NAPA,The Great American Getaway 400,21,1,1,1.0,0,1.0,21_NAPA
+NAPA,Brickyard 400,22,3,186,62.0,39,75.0,22_NAPA
+NAPA,Cook Out 400 (Richmond),23,2,28,14.0,16,22.0,23_NAPA
+NAPA,Hollywood Casino 400 Presented by ESPN Bet,30,1,1,1.0,0,1.0,30_NAPA
+NAPA,YellaWood 500,31,1,1,1.0,0,1.0,31_NAPA
+NAPA,South Point 400,33,1,1,1.0,0,1.0,33_NAPA
+NAPA,Straight Talk Wireless 400,34,2,40,20.0,14,27.0,34_NAPA

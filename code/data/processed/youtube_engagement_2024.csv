@@ -1,0 +1,181 @@
+race_number,race_name,race_date,sponsor,total_race_views,sponsor_video_count,sponsor_video_views,sponsor_video_likes,view_share
+1,Daytona 500,2024-02-19,FedEx,2455777,0,0,0,0.0
+1,Daytona 500,2024-02-19,NAPA,2455777,0,0,0,0.0
+1,Daytona 500,2024-02-19,McDonald's,2455777,0,0,0,0.0
+1,Daytona 500,2024-02-19,Ally,2455777,0,0,0,0.0
+1,Daytona 500,2024-02-19,Busch Light,2455777,0,0,0,0.0
+2,Ambetter Health 400,2024-02-25,FedEx,708790,1,266758,3960,37.6357
+2,Ambetter Health 400,2024-02-25,NAPA,708790,1,266758,3960,37.6357
+2,Ambetter Health 400,2024-02-25,McDonald's,708790,0,0,0,0.0
+2,Ambetter Health 400,2024-02-25,Ally,708790,0,0,0,0.0
+2,Ambetter Health 400,2024-02-25,Busch Light,708790,0,0,0,0.0
+3,Pennzoil 400 presented by Jiffy Lube,2024-03-03,FedEx,290565,1,111,2,0.0382
+3,Pennzoil 400 presented by Jiffy Lube,2024-03-03,NAPA,290565,0,0,0,0.0
+3,Pennzoil 400 presented by Jiffy Lube,2024-03-03,McDonald's,290565,0,0,0,0.0
+3,Pennzoil 400 presented by Jiffy Lube,2024-03-03,Ally,290565,0,0,0,0.0
+3,Pennzoil 400 presented by Jiffy Lube,2024-03-03,Busch Light,290565,0,0,0,0.0
+4,Shriners Childrens 500,2024-03-10,FedEx,237786,0,0,0,0.0
+4,Shriners Childrens 500,2024-03-10,NAPA,237786,0,0,0,0.0
+4,Shriners Childrens 500,2024-03-10,McDonald's,237786,0,0,0,0.0
+4,Shriners Childrens 500,2024-03-10,Ally,237786,0,0,0,0.0
+4,Shriners Childrens 500,2024-03-10,Busch Light,237786,0,0,0,0.0
+5,Food City 500,2024-03-17,FedEx,415804,1,149668,2289,35.9948
+5,Food City 500,2024-03-17,NAPA,415804,0,0,0,0.0
+5,Food City 500,2024-03-17,McDonald's,415804,0,0,0,0.0
+5,Food City 500,2024-03-17,Ally,415804,0,0,0,0.0
+5,Food City 500,2024-03-17,Busch Light,415804,0,0,0,0.0
+6,Echopark Automotive Grand Prix,2024-03-24,FedEx,411505,0,0,0,0.0
+6,Echopark Automotive Grand Prix,2024-03-24,NAPA,411505,1,99486,1888,24.1761
+6,Echopark Automotive Grand Prix,2024-03-24,McDonald's,411505,0,0,0,0.0
+6,Echopark Automotive Grand Prix,2024-03-24,Ally,411505,1,99486,1888,24.1761
+6,Echopark Automotive Grand Prix,2024-03-24,Busch Light,411505,0,0,0,0.0
+7,Toyota Owners 400,2024-03-31,FedEx,400473,1,125196,1046,31.262
+7,Toyota Owners 400,2024-03-31,NAPA,400473,0,0,0,0.0
+7,Toyota Owners 400,2024-03-31,McDonald's,400473,1,125196,1046,31.262
+7,Toyota Owners 400,2024-03-31,Ally,400473,1,125196,1046,31.262
+7,Toyota Owners 400,2024-03-31,Busch Light,400473,0,0,0,0.0
+8,Cook Out 400 (Martinsville),2024-04-07,FedEx,360891,1,121023,1265,33.5345
+8,Cook Out 400 (Martinsville),2024-04-07,NAPA,360891,1,121023,1265,33.5345
+8,Cook Out 400 (Martinsville),2024-04-07,McDonald's,360891,0,0,0,0.0
+8,Cook Out 400 (Martinsville),2024-04-07,Ally,360891,0,0,0,0.0
+8,Cook Out 400 (Martinsville),2024-04-07,Busch Light,360891,0,0,0,0.0
+9,Autotrader EchoPark Automotive 400,2024-04-14,FedEx,798981,1,81456,856,10.195
+9,Autotrader EchoPark Automotive 400,2024-04-14,NAPA,798981,1,99486,1888,12.4516
+9,Autotrader EchoPark Automotive 400,2024-04-14,McDonald's,798981,0,0,0,0.0
+9,Autotrader EchoPark Automotive 400,2024-04-14,Ally,798981,1,99486,1888,12.4516
+9,Autotrader EchoPark Automotive 400,2024-04-14,Busch Light,798981,0,0,0,0.0
+10,GEICO 500,2024-04-21,FedEx,909394,1,237620,1782,26.1295
+10,GEICO 500,2024-04-21,NAPA,909394,1,237620,1782,26.1295
+10,GEICO 500,2024-04-21,McDonald's,909394,1,237620,1782,26.1295
+10,GEICO 500,2024-04-21,Ally,909394,0,0,0,0.0
+10,GEICO 500,2024-04-21,Busch Light,909394,1,237620,1782,26.1295
+11,Wurth 400,2024-04-28,FedEx,275821,2,79916,1422,28.9739
+11,Wurth 400,2024-04-28,NAPA,275821,0,0,0,0.0
+11,Wurth 400,2024-04-28,McDonald's,275821,0,0,0,0.0
+11,Wurth 400,2024-04-28,Ally,275821,0,0,0,0.0
+11,Wurth 400,2024-04-28,Busch Light,275821,0,0,0,0.0
+12,Advent Health 400,2024-05-05,FedEx,534117,1,178015,2277,33.3288
+12,Advent Health 400,2024-05-05,NAPA,534117,0,0,0,0.0
+12,Advent Health 400,2024-05-05,McDonald's,534117,1,178015,2277,33.3288
+12,Advent Health 400,2024-05-05,Ally,534117,0,0,0,0.0
+12,Advent Health 400,2024-05-05,Busch Light,534117,1,178015,2277,33.3288
+13,Goodyear 400,2024-05-12,FedEx,494932,0,0,0,0.0
+13,Goodyear 400,2024-05-12,NAPA,494932,0,0,0,0.0
+13,Goodyear 400,2024-05-12,McDonald's,494932,0,0,0,0.0
+13,Goodyear 400,2024-05-12,Ally,494932,0,0,0,0.0
+13,Goodyear 400,2024-05-12,Busch Light,494932,0,0,0,0.0
+14,Coca-Cola 600,2024-05-26,FedEx,384302,0,0,0,0.0
+14,Coca-Cola 600,2024-05-26,NAPA,384302,0,0,0,0.0
+14,Coca-Cola 600,2024-05-26,McDonald's,384302,0,0,0,0.0
+14,Coca-Cola 600,2024-05-26,Ally,384302,0,0,0,0.0
+14,Coca-Cola 600,2024-05-26,Busch Light,384302,1,119026,1323,30.972
+15,Enjoy Illinois 300 presented by Ticketsmarter,2024-06-02,FedEx,110106,0,0,0,0.0
+15,Enjoy Illinois 300 presented by Ticketsmarter,2024-06-02,NAPA,110106,1,91344,1261,82.9601
+15,Enjoy Illinois 300 presented by Ticketsmarter,2024-06-02,McDonald's,110106,0,0,0,0.0
+15,Enjoy Illinois 300 presented by Ticketsmarter,2024-06-02,Ally,110106,0,0,0,0.0
+15,Enjoy Illinois 300 presented by Ticketsmarter,2024-06-02,Busch Light,110106,0,0,0,0.0
+16,Toyota-Save Mart 350,2024-06-09,FedEx,483750,1,144133,1617,29.7949
+16,Toyota-Save Mart 350,2024-06-09,NAPA,483750,1,144133,1617,29.7949
+16,Toyota-Save Mart 350,2024-06-09,McDonald's,483750,0,0,0,0.0
+16,Toyota-Save Mart 350,2024-06-09,Ally,483750,0,0,0,0.0
+16,Toyota-Save Mart 350,2024-06-09,Busch Light,483750,0,0,0,0.0
+17,Iowa Corn 350 Powered By Ethanol,2024-06-16,FedEx,380702,1,109911,1734,28.8706
+17,Iowa Corn 350 Powered By Ethanol,2024-06-16,NAPA,380702,0,0,0,0.0
+17,Iowa Corn 350 Powered By Ethanol,2024-06-16,McDonald's,380702,0,0,0,0.0
+17,Iowa Corn 350 Powered By Ethanol,2024-06-16,Ally,380702,0,0,0,0.0
+17,Iowa Corn 350 Powered By Ethanol,2024-06-16,Busch Light,380702,0,0,0,0.0
+18,USA Today 301,2024-06-23,FedEx,96971,0,0,0,0.0
+18,USA Today 301,2024-06-23,NAPA,96971,0,0,0,0.0
+18,USA Today 301,2024-06-23,McDonald's,96971,1,3501,80,3.6104
+18,USA Today 301,2024-06-23,Ally,96971,0,0,0,0.0
+18,USA Today 301,2024-06-23,Busch Light,96971,0,0,0,0.0
+19,Ally 400,2024-06-30,FedEx,555481,1,30814,439,5.5473
+19,Ally 400,2024-06-30,NAPA,555481,0,0,0,0.0
+19,Ally 400,2024-06-30,McDonald's,555481,0,0,0,0.0
+19,Ally 400,2024-06-30,Ally,555481,5,530441,6845,95.4922
+19,Ally 400,2024-06-30,Busch Light,555481,0,0,0,0.0
+20,Grant Park 165,2024-07-07,FedEx,937590,0,0,0,0.0
+20,Grant Park 165,2024-07-07,NAPA,937590,0,0,0,0.0
+20,Grant Park 165,2024-07-07,McDonald's,937590,1,205933,2972,21.9641
+20,Grant Park 165,2024-07-07,Ally,937590,2,529967,6874,56.5244
+20,Grant Park 165,2024-07-07,Busch Light,937590,0,0,0,0.0
+21,The Great American Getaway 400,2024-07-14,FedEx,240386,1,7372,116,3.0667
+21,The Great American Getaway 400,2024-07-14,NAPA,240386,0,0,0,0.0
+21,The Great American Getaway 400,2024-07-14,McDonald's,240386,0,0,0,0.0
+21,The Great American Getaway 400,2024-07-14,Ally,240386,1,7372,116,3.0667
+21,The Great American Getaway 400,2024-07-14,Busch Light,240386,0,0,0,0.0
+22,Brickyard 400,2024-07-21,FedEx,546831,1,213802,2614,39.0984
+22,Brickyard 400,2024-07-21,NAPA,546831,1,213802,2614,39.0984
+22,Brickyard 400,2024-07-21,McDonald's,546831,1,213802,2614,39.0984
+22,Brickyard 400,2024-07-21,Ally,546831,0,0,0,0.0
+22,Brickyard 400,2024-07-21,Busch Light,546831,0,0,0,0.0
+23,Cook Out 400 (Richmond),2024-08-11,FedEx,555831,1,153846,1543,27.6786
+23,Cook Out 400 (Richmond),2024-08-11,NAPA,555831,0,0,0,0.0
+23,Cook Out 400 (Richmond),2024-08-11,McDonald's,555831,1,115096,1017,20.707
+23,Cook Out 400 (Richmond),2024-08-11,Ally,555831,0,0,0,0.0
+23,Cook Out 400 (Richmond),2024-08-11,Busch Light,555831,1,115096,1017,20.707
+24,FireKeepers Casino 400,2024-08-19,FedEx,460184,1,176781,2177,38.4153
+24,FireKeepers Casino 400,2024-08-19,NAPA,460184,1,176781,2177,38.4153
+24,FireKeepers Casino 400,2024-08-19,McDonald's,460184,0,0,0,0.0
+24,FireKeepers Casino 400,2024-08-19,Ally,460184,0,0,0,0.0
+24,FireKeepers Casino 400,2024-08-19,Busch Light,460184,1,176781,2177,38.4153
+25,Coke Zero Sugar 400,2024-08-24,FedEx,797651,0,0,0,0.0
+25,Coke Zero Sugar 400,2024-08-24,NAPA,797651,0,0,0,0.0
+25,Coke Zero Sugar 400,2024-08-24,McDonald's,797651,1,55516,781,6.9599
+25,Coke Zero Sugar 400,2024-08-24,Ally,797651,0,0,0,0.0
+25,Coke Zero Sugar 400,2024-08-24,Busch Light,797651,0,0,0,0.0
+26,Cook Out Southern 500,2024-09-01,FedEx,469339,1,168548,2194,35.9118
+26,Cook Out Southern 500,2024-09-01,NAPA,469339,0,0,0,0.0
+26,Cook Out Southern 500,2024-09-01,McDonald's,469339,1,168548,2194,35.9118
+26,Cook Out Southern 500,2024-09-01,Ally,469339,0,0,0,0.0
+26,Cook Out Southern 500,2024-09-01,Busch Light,469339,0,0,0,0.0
+27,Quaker State 400 available at Walmart,2024-09-08,FedEx,310902,0,0,0,0.0
+27,Quaker State 400 available at Walmart,2024-09-08,NAPA,310902,0,0,0,0.0
+27,Quaker State 400 available at Walmart,2024-09-08,McDonald's,310902,0,0,0,0.0
+27,Quaker State 400 available at Walmart,2024-09-08,Ally,310902,0,0,0,0.0
+27,Quaker State 400 available at Walmart,2024-09-08,Busch Light,310902,0,0,0,0.0
+28,Go Bowling at the Glen,2024-09-15,FedEx,517761,1,182839,3164,35.3134
+28,Go Bowling at the Glen,2024-09-15,NAPA,517761,0,0,0,0.0
+28,Go Bowling at the Glen,2024-09-15,McDonald's,517761,0,0,0,0.0
+28,Go Bowling at the Glen,2024-09-15,Ally,517761,0,0,0,0.0
+28,Go Bowling at the Glen,2024-09-15,Busch Light,517761,1,182839,3164,35.3134
+29,Bass Pro Shops Night Race,2024-09-21,FedEx,447605,1,170813,1976,38.1615
+29,Bass Pro Shops Night Race,2024-09-21,NAPA,447605,0,0,0,0.0
+29,Bass Pro Shops Night Race,2024-09-21,McDonald's,447605,0,0,0,0.0
+29,Bass Pro Shops Night Race,2024-09-21,Ally,447605,0,0,0,0.0
+29,Bass Pro Shops Night Race,2024-09-21,Busch Light,447605,0,0,0,0.0
+30,Hollywood Casino 400 Presented by ESPN Bet,2024-09-29,FedEx,179930,0,0,0,0.0
+30,Hollywood Casino 400 Presented by ESPN Bet,2024-09-29,NAPA,179930,0,0,0,0.0
+30,Hollywood Casino 400 Presented by ESPN Bet,2024-09-29,McDonald's,179930,0,0,0,0.0
+30,Hollywood Casino 400 Presented by ESPN Bet,2024-09-29,Ally,179930,0,0,0,0.0
+30,Hollywood Casino 400 Presented by ESPN Bet,2024-09-29,Busch Light,179930,0,0,0,0.0
+31,YellaWood 500,2024-10-06,FedEx,455583,1,237680,2669,52.1705
+31,YellaWood 500,2024-10-06,NAPA,455583,0,0,0,0.0
+31,YellaWood 500,2024-10-06,McDonald's,455583,0,0,0,0.0
+31,YellaWood 500,2024-10-06,Ally,455583,0,0,0,0.0
+31,YellaWood 500,2024-10-06,Busch Light,455583,0,0,0,0.0
+32,Bank of America ROVAL 400,2024-10-13,FedEx,577424,1,121017,1632,20.9581
+32,Bank of America ROVAL 400,2024-10-13,NAPA,577424,0,0,0,0.0
+32,Bank of America ROVAL 400,2024-10-13,McDonald's,577424,1,121017,1632,20.9581
+32,Bank of America ROVAL 400,2024-10-13,Ally,577424,1,121017,1632,20.9581
+32,Bank of America ROVAL 400,2024-10-13,Busch Light,577424,0,0,0,0.0
+33,South Point 400,2024-10-20,FedEx,243428,0,0,0,0.0
+33,South Point 400,2024-10-20,NAPA,243428,0,0,0,0.0
+33,South Point 400,2024-10-20,McDonald's,243428,0,0,0,0.0
+33,South Point 400,2024-10-20,Ally,243428,0,0,0,0.0
+33,South Point 400,2024-10-20,Busch Light,243428,0,0,0,0.0
+34,Straight Talk Wireless 400,2024-10-27,FedEx,460331,2,23945,213,5.2017
+34,Straight Talk Wireless 400,2024-10-27,NAPA,460331,1,116,0,0.0252
+34,Straight Talk Wireless 400,2024-10-27,McDonald's,460331,0,0,0,0.0
+34,Straight Talk Wireless 400,2024-10-27,Ally,460331,0,0,0,0.0
+34,Straight Talk Wireless 400,2024-10-27,Busch Light,460331,0,0,0,0.0
+35,XFINITY 500,2024-11-03,FedEx,163070,0,0,0,0.0
+35,XFINITY 500,2024-11-03,NAPA,163070,0,0,0,0.0
+35,XFINITY 500,2024-11-03,McDonald's,163070,0,0,0,0.0
+35,XFINITY 500,2024-11-03,Ally,163070,0,0,0,0.0
+35,XFINITY 500,2024-11-03,Busch Light,163070,0,0,0,0.0
+36,Cup Series Championship,2024-11-10,FedEx,385488,0,0,0,0.0
+36,Cup Series Championship,2024-11-10,NAPA,385488,0,0,0,0.0
+36,Cup Series Championship,2024-11-10,McDonald's,385488,0,0,0,0.0
+36,Cup Series Championship,2024-11-10,Ally,385488,0,0,0,0.0
+36,Cup Series Championship,2024-11-10,Busch Light,385488,0,0,0,0.0

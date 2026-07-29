@@ -1,0 +1,18 @@
+# Analysis
+pandas
+numpy
+matplotlib
+seaborn
+tabulate
+
+# Data collection
+requests
+google-api-python-client
+
+# Reporting
+python-docx
+python-pptx
+
+# Notebooks
+jupyter
+nbconvert

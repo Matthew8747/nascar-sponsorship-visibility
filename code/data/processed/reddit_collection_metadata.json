@@ -1,0 +1,25 @@
+{
+  "collection_date": "2026-07-21T22:32:28.325863",
+  "method": "PullPush archive API (api.pullpush.io) - Pushshift successor",
+  "why_not_official_api": "attempt 1: PRAW/official API returns 403/429 for unauthenticated historical search (Reddit 2023-2025 API changes)",
+  "why_not_rss": "attempt 2: r/NASCAR/search.rss reachable but exposes no score/upvote/comment data and caps ~25 results per query; produced only 43 in-window mentions over 22/36 races with all engagement NaN",
+  "params": {
+    "subreddit": "r/NASCAR",
+    "after": "2024-02-18T00:00:00",
+    "before": "2024-11-10T00:00:00",
+    "page_size": 100,
+    "sort": "desc by created_utc"
+  },
+  "season_window": "2024-02-18 to 2024-11-10",
+  "mentions_in_2024_window": 96,
+  "races_covered": 30,
+  "engagement_metrics_available": true,
+  "engagement_quality": {
+    "posts_at_score_floor_<=1": 85,
+    "posts_with_zero_comments": 75,
+    "total_posts": 96,
+    "note": "PullPush captured most posts within minutes of creation, so their archived score is the creation-time value (1). Live refresh via reddit.com/api/info.json returns 403. Use mention_count as the primary Reddit visibility signal; engagement columns are a lower bound useful for identifying viral outliers only."
+  },
+  "precision_note": "PullPush does substring matching; every hit is re-validated against a word-boundary regex over title + selftext so that e.g. \"finally\" does not count as an \"Ally\" mention.",
+  "race_attribution": "mention assigned to the most recent race on or before its post date"
+}
